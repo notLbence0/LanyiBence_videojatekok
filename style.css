@@ -59,3 +59,10 @@ p {
     grid-template-columns: 1fr 1fr 1fr;
     gap: 10px;
 }
+
+@media screen and (max-width: 600px;) {
+    .jatekok{
+        grid-template-columns: 1fr;
+    }
+}
+    
